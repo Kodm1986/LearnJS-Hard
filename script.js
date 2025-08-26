@@ -16,6 +16,16 @@ for (var i = 1; i < digits.length; ++i) {
 
 console.log(total);
 
+total = total ** 3;
+
+console.log(total);
+
+let textTotal = total.toString();
+console.log(textTotal);
+
+cutTotal = textTotal.slice(0, 2);
+
+console.log(cutTotal);
 
 
 
