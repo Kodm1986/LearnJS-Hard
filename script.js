@@ -1,3 +1,5 @@
+'use strick'
+
 let num = 266219;
 const digits = [];
 
