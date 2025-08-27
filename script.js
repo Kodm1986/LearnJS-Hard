@@ -25,7 +25,7 @@ console.log(textTotal);
 
 cutTotal = textTotal.slice(0, 2);
 
-console.log(cutTotal);
+console.log(Number(cutTotal));
 
 
 let totalNew = digits.reduce(function (a, b) {
