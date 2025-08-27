@@ -8,7 +8,7 @@ while (num > 0) {
 
 console.log(digits);
 
-var total = digits[0];
+let total = digits[0];
 
 for (var i = 1; i < digits.length; ++i) {
     total *= digits[i];
@@ -28,4 +28,7 @@ cutTotal = textTotal.slice(0, 2);
 console.log(cutTotal);
 
 
-
+let totalNew = digits.reduce(function (a, b) {
+    return a * b;
+});
+console.log(totalNew);
